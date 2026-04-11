@@ -1,2 +1,3 @@
-# First-Proiect-idk
-i just started github idk what is this platform
+# First-Proiect-Introduction
+Hello everyone. im Dorian. A young teenager who is taking IT Hardware/Software as a real future carrier. Im a starter in Software. 
+Hardware side. I have done numerous maintenances.
