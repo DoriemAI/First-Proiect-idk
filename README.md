@@ -16,7 +16,7 @@ ill describe my lifetime IT activities. so i already opened up 2x ps4 slim, 3x p
 SSD: SAMSUNG 870 EVO 1TB 100% HEALTH
 - HDD: 500 GB, 5400 RPM, WD Blue, WD5000LPVX
 - Monitor: Samsung T24D390 (60 Hz, Full HD, HDMI 1.3/1.4)
-- Cooling: DeepCool AK400 Zero Dark., multiple fans via Fan Hub, no remote
+- Cooling: DeepCool AK400 Zero Dark, multiple fans via Fan Hub, no remote
 - Keyboard: Razer BlackWidow V3 Tenkeyless
 - Mouse: Aquirys Phoenix
 - Headset: Aquirys Altair
@@ -25,9 +25,9 @@ SSD: SAMSUNG 870 EVO 1TB 100% HEALTH
 
 i also have two rx5700xt GPUs. i upgraded my own laptop (Asus Vivobook M515D, Ryzen 3 3250U) from 8GB to 16GB RAM, with a 512GB NVMe SSD, and i have done uncountable IT repairs over time.
 
-i opened up GPUs, PSUs, and modern phones, and i am able to analyse technical problems and understand what is happening inside the hardware. i have proof for my work, just i wont show now.
+opened up GPUs, PSUs, and modern phones, and i am able to analyse technical problems and understand what is happening inside the hardware. i have proof for my work, just i wont show now.
 
-i consider myself one of the best IT guys in my school, and i also successfully built a full modern PC for my friend:
+i can consider myself one of the best IT guys in my school, and i also successfully built a full modern PC for my friend:
 
 i5 12600kf, asus prime b760 plus, 32gb ddr5 kingston fury beast 5600mhz, ssd kingston fury renegade 1tb, rtx 4060 gigabyte dual ventus, corsair frame 4000d rs airflow white, Gigabyte up750dm, arctic liquid freezer iii 240mm.
 
@@ -35,4 +35,15 @@ besides all of this, i have thermal paste (arctic mx4), thermal pads (arctic tp3
 
 other tools and devices are not listed for the reason of its not a major upgrade or important hardware operation.
 
-As an example of the 
+As an example of the minor works is my recent CPU cooler repalcement. from a stock one.
+
+except my pc maintenaces there are friend or deeper optimizations. not one. More and these works are constant. regardless of who owns the device.
+Note: All these works have a valid proof available for publicating.
+
+Next i must take it in detail my software side.
+
+while im in 7th class(romanian school system) i did not leave software even if it was no bare minimum what i imagined.
+
+I have Visual Studio available and ready for project. And Visual Code too for Python.
+Studio fot C++. Visaul Code for Python.
+
